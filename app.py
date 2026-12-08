@@ -65,7 +65,7 @@ def ask_gemini(prompt, temperature=0.3):
     if client is None:
         raise RuntimeError("Gemini API key is missing. Add it in the sidebar.")
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(temperature=temperature),
     )
